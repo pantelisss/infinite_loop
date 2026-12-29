@@ -2,161 +2,155 @@
 <html lang="en">
 
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Infinite Loop O.E. – Mobile apps for iOS and Android</title>
-  <meta name="description" content="INFINITE LOOP O.E. designs and builds native mobile apps for iOS and Android, and creates its own consumer apps such as Paramythi.">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Infinite Loop – Mobile apps for iOS and Android</title>
+  <meta name="description" content="Infinite Loop designs and builds native mobile apps for iOS and Android, and creates its own products.">
+  <meta property="og:title" content="Infinite Loop – Mobile apps for iOS and Android">
+  <meta property="og:description" content="Infinite Loop designs and builds native mobile apps for iOS and Android, and creates its own products.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://infinite-loop.gr/">
+  <meta property="og:image" content="https://infinite-loop.gr/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#edf1f6">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preload" href="fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/home.css">
 </head>
 
-<body>
+<body class="home">
   <header>
-    <img src="inf_white.svg" alt="Infinite Loop Logo" class="logo">
-    <div class="header-content">
-      <h1>Infinite Loop</h1>
-      <p>Mobile apps for iOS and Android</p>
+    <div class="in bar">
+      <a class="brand" href="#top"><img src="logo.svg" alt="Infinite Loop" width="557" height="82"></a>
+      <nav aria-label="Main">
+        <a href="#products">Products</a>
+        <a class="opt" href="#services">Services</a>
+        <a class="btn btn-ink" href="#contact">Contact us</a>
+      </nav>
     </div>
-    <nav>
-      <a href="#about">About</a>
-      <a href="#services">Services</a>
-      <a href="#products">Products</a>
-      <a href="#contact">Contact</a>
-    </nav>
   </header>
-  <main>
+
+  <main id="top">
     <section class="hero">
-      <p class="tagline">We design and build mobile apps for iOS and Android.</p>
-      <p>INFINITE LOOP O.E. is a software company based in Greece. We create our own consumer apps and help other
-        companies turn ideas into reliable, well-designed mobile products.</p>
-    </section>
-
-    <section id="about">
-      <h2>About us</h2>
-      <p>Infinite Loop was founded by mobile engineers Pantelis Giazitsis and Manolis Zervos.</p>
-      <p>We focus on native technologies (Swift / SwiftUI and Kotlin / Jetpack Compose), cloud back-ends and
-        privacy-friendly use of AI, with special care for families and children.</p>
-    </section>
-
-    <section id="services">
-      <h2>What we do</h2>
-      <ul class="cards">
-        <li><h3>Native mobile apps</h3><p>iOS and Android apps, from the first idea and design to the App Store and Google Play.</p></li>
-        <li><h3>Cloud back-ends</h3><p>Secure, scalable back-ends on Google Cloud and Firebase, with EU data residency.</p></li>
-        <li><h3>AI-powered features</h3><p>Responsible use of modern AI for text, images and voice, with privacy by design.</p></li>
-      </ul>
-    </section>
-
-    <section id="products">
-      <h2>Our products</h2>
-      <div class="product">
-        <h3>Paramythi <span class="badge">Coming 2027</span></h3>
-        <p>Paramythi (Greek for "fairy tale") turns a child's drawing into a personalised, illustrated bedtime story,
-          narrated in Greek. The child is the hero and the characters of their own drawing come alive on every page.
-          Parents can also record their own voice to read the story.</p>
-        <p>The app is designed for parents, with strict privacy for children's data: drawing photos are deleted after the
-          story is created, data is stored in the EU and is never used to train AI models.</p>
+      <div class="in">
+        <div>
+          <h1>We design and build <em>mobile apps.</em></h1>
+          <p class="lead">Infinite Loop is a software company based in Greece. We create our own products and help other companies turn ideas into reliable, well-designed apps for iOS and Android.</p>
+          <div class="actions"><a class="btn btn-ink" href="#contact">Talk to us</a><a class="btn btn-line" href="#services">What we do</a></div>
+        </div>
+        <svg class="links" viewBox="-60 -44 120 88" fill="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="g1" gradientUnits="userSpaceOnUse" x1="-29" y1="29" x2="8" y2="-8"><stop stop-color="#2148e5"/><stop offset="1" stop-color="#4a70ff"/></linearGradient>
+            <linearGradient id="g2" gradientUnits="userSpaceOnUse" x1="-8" y1="8" x2="29" y2="-29"><stop stop-color="#ff5a36"/><stop offset="1" stop-color="#ff8a6b"/></linearGradient>
+          </defs>
+          <g transform="rotate(45)">
+            <g class="rings"><rect x="-38.5" y="-17.5" width="56" height="56" rx="17.2" stroke="#2148e5" style="--i:0"/><rect x="-45" y="-24" width="69" height="69" rx="22.4" stroke="#2148e5" style="--i:1"/><rect x="-51.5" y="-30.5" width="82" height="82" rx="27.6" stroke="#2148e5" style="--i:2"/><rect x="-58" y="-37" width="95" height="95" rx="32.8" stroke="#2148e5" style="--i:3"/><rect x="-64.5" y="-43.5" width="108" height="108" rx="38" stroke="#2148e5" style="--i:4"/><rect x="-17.5" y="-38.5" width="56" height="56" rx="17.2" stroke="#ff6b4a" style="--i:0"/><rect x="-24" y="-45" width="69" height="69" rx="22.4" stroke="#ff6b4a" style="--i:1"/><rect x="-30.5" y="-51.5" width="82" height="82" rx="27.6" stroke="#ff6b4a" style="--i:2"/><rect x="-37" y="-58" width="95" height="95" rx="32.8" stroke="#ff6b4a" style="--i:3"/><rect x="-43.5" y="-64.5" width="108" height="108" rx="38" stroke="#ff6b4a" style="--i:4"/></g>
+            <g stroke-width="8"><path d="M-1.5 -8.5A10 10 0 0 1 8.5 1.5V19.5A10 10 0 0 1 -1.5 29.5H-19.5A10 10 0 0 1 -29.5 19.5V1.5A10 10 0 0 1 -19.5 -8.5H-15.5" stroke="url(#g1)"/><path d="M1.5 8.5A10 10 0 0 1 -8.5 -1.5V-19.5A10 10 0 0 1 1.5 -29.5H19.5A10 10 0 0 1 29.5 -19.5V-1.5A10 10 0 0 1 19.5 8.5H15.5" stroke="url(#g2)"/></g>
+            <g stroke="#fff" stroke-width="8"><path class="light l1" d="M-1.5 -8.5A10 10 0 0 1 8.5 1.5V19.5A10 10 0 0 1 -1.5 29.5H-19.5A10 10 0 0 1 -29.5 19.5V1.5A10 10 0 0 1 -19.5 -8.5H-15.5" pathLength="100" stroke-dasharray="28 300" style="--n:28;--s:0"/><path class="light l1" d="M-1.5 -8.5A10 10 0 0 1 8.5 1.5V19.5A10 10 0 0 1 -1.5 29.5H-19.5A10 10 0 0 1 -29.5 19.5V1.5A10 10 0 0 1 -19.5 -8.5H-15.5" pathLength="100" stroke-dasharray="25 300" style="--n:25;--s:1.5"/><path class="light l1" d="M-1.5 -8.5A10 10 0 0 1 8.5 1.5V19.5A10 10 0 0 1 -1.5 29.5H-19.5A10 10 0 0 1 -29.5 19.5V1.5A10 10 0 0 1 -19.5 -8.5H-15.5" pathLength="100" stroke-dasharray="22 300" style="--n:22;--s:3"/><path class="light l1" d="M-1.5 -8.5A10 10 0 0 1 8.5 1.5V19.5A10 10 0 0 1 -1.5 29.5H-19.5A10 10 0 0 1 -29.5 19.5V1.5A10 10 0 0 1 -19.5 -8.5H-15.5" pathLength="100" stroke-dasharray="19 300" style="--n:19;--s:4.5"/><path class="light l1" d="M-1.5 -8.5A10 10 0 0 1 8.5 1.5V19.5A10 10 0 0 1 -1.5 29.5H-19.5A10 10 0 0 1 -29.5 19.5V1.5A10 10 0 0 1 -19.5 -8.5H-15.5" pathLength="100" stroke-dasharray="16 300" style="--n:16;--s:6"/><path class="light l1" d="M-1.5 -8.5A10 10 0 0 1 8.5 1.5V19.5A10 10 0 0 1 -1.5 29.5H-19.5A10 10 0 0 1 -29.5 19.5V1.5A10 10 0 0 1 -19.5 -8.5H-15.5" pathLength="100" stroke-dasharray="13 300" style="--n:13;--s:7.5"/><path class="light l1" d="M-1.5 -8.5A10 10 0 0 1 8.5 1.5V19.5A10 10 0 0 1 -1.5 29.5H-19.5A10 10 0 0 1 -29.5 19.5V1.5A10 10 0 0 1 -19.5 -8.5H-15.5" pathLength="100" stroke-dasharray="10 300" style="--n:10;--s:9"/><path class="light l1" d="M-1.5 -8.5A10 10 0 0 1 8.5 1.5V19.5A10 10 0 0 1 -1.5 29.5H-19.5A10 10 0 0 1 -29.5 19.5V1.5A10 10 0 0 1 -19.5 -8.5H-15.5" pathLength="100" stroke-dasharray="7 300" style="--n:7;--s:10.5"/><path class="light l1" d="M-1.5 -8.5A10 10 0 0 1 8.5 1.5V19.5A10 10 0 0 1 -1.5 29.5H-19.5A10 10 0 0 1 -29.5 19.5V1.5A10 10 0 0 1 -19.5 -8.5H-15.5" pathLength="100" stroke-dasharray="4 300" style="--n:4;--s:12"/><path class="light l2" d="M1.5 8.5A10 10 0 0 1 -8.5 -1.5V-19.5A10 10 0 0 1 1.5 -29.5H19.5A10 10 0 0 1 29.5 -19.5V-1.5A10 10 0 0 1 19.5 8.5H15.5" pathLength="100" stroke-dasharray="28 300" style="--n:28;--s:0"/><path class="light l2" d="M1.5 8.5A10 10 0 0 1 -8.5 -1.5V-19.5A10 10 0 0 1 1.5 -29.5H19.5A10 10 0 0 1 29.5 -19.5V-1.5A10 10 0 0 1 19.5 8.5H15.5" pathLength="100" stroke-dasharray="25 300" style="--n:25;--s:1.5"/><path class="light l2" d="M1.5 8.5A10 10 0 0 1 -8.5 -1.5V-19.5A10 10 0 0 1 1.5 -29.5H19.5A10 10 0 0 1 29.5 -19.5V-1.5A10 10 0 0 1 19.5 8.5H15.5" pathLength="100" stroke-dasharray="22 300" style="--n:22;--s:3"/><path class="light l2" d="M1.5 8.5A10 10 0 0 1 -8.5 -1.5V-19.5A10 10 0 0 1 1.5 -29.5H19.5A10 10 0 0 1 29.5 -19.5V-1.5A10 10 0 0 1 19.5 8.5H15.5" pathLength="100" stroke-dasharray="19 300" style="--n:19;--s:4.5"/><path class="light l2" d="M1.5 8.5A10 10 0 0 1 -8.5 -1.5V-19.5A10 10 0 0 1 1.5 -29.5H19.5A10 10 0 0 1 29.5 -19.5V-1.5A10 10 0 0 1 19.5 8.5H15.5" pathLength="100" stroke-dasharray="16 300" style="--n:16;--s:6"/><path class="light l2" d="M1.5 8.5A10 10 0 0 1 -8.5 -1.5V-19.5A10 10 0 0 1 1.5 -29.5H19.5A10 10 0 0 1 29.5 -19.5V-1.5A10 10 0 0 1 19.5 8.5H15.5" pathLength="100" stroke-dasharray="13 300" style="--n:13;--s:7.5"/><path class="light l2" d="M1.5 8.5A10 10 0 0 1 -8.5 -1.5V-19.5A10 10 0 0 1 1.5 -29.5H19.5A10 10 0 0 1 29.5 -19.5V-1.5A10 10 0 0 1 19.5 8.5H15.5" pathLength="100" stroke-dasharray="10 300" style="--n:10;--s:9"/><path class="light l2" d="M1.5 8.5A10 10 0 0 1 -8.5 -1.5V-19.5A10 10 0 0 1 1.5 -29.5H19.5A10 10 0 0 1 29.5 -19.5V-1.5A10 10 0 0 1 19.5 8.5H15.5" pathLength="100" stroke-dasharray="7 300" style="--n:7;--s:10.5"/><path class="light l2" d="M1.5 8.5A10 10 0 0 1 -8.5 -1.5V-19.5A10 10 0 0 1 1.5 -29.5H19.5A10 10 0 0 1 29.5 -19.5V-1.5A10 10 0 0 1 19.5 8.5H15.5" pathLength="100" stroke-dasharray="4 300" style="--n:4;--s:12"/></g>
+          </g>
+        </svg>
       </div>
     </section>
 
-    <section id="contact">
-      <h2>Contact us</h2>
-      <p class="contact-details">
-        <strong>INFINITE LOOP O.E.</strong><br>
-        <span class="address">Mylopotamos, Kythira, Greece</span><br>
-        Phone: <a href="tel:+306948045683">+30 694 804 5683</a><br>
-        Email: <a href="mailto:info@infinite-loop.gr">info@infinite-loop.gr</a>
-      </p>
-      <form id="contact-form" class="contact-form" method="POST" action="#">
-        <div class="form-group">
-          <label for="name" id="label-name">Name</label><br>
-          <input type="text" id="name" name="name" required>
+    <section class="stack" aria-label="Technologies we work with">
+      <ul class="in"><li>Swift</li><li>SwiftUI</li><li>Kotlin</li><li>Jetpack Compose</li><li>Firebase</li><li>Google Cloud</li></ul>
+    </section>
+
+    <section id="products" class="block">
+      <div class="in">
+        <div class="head"><h2>Our own products</h2><p>Alongside client work, we turn our own ideas into products that we design, build and run ourselves.</p></div>
+
+        <!-- To add a product: copy an <article class="product">, change its id and content.
+             It gets the white card by default; for its own colours add a class like .pop or .tale in home.css. -->
+        <article id="popreport" class="product pop">
+          <div>
+            <div class="pname"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0f172a"/><g stroke="#f0b429" fill="none" stroke-width="3" stroke-linecap="round"><circle cx="32" cy="32" r="27" stroke-dasharray="160.6 9" transform="rotate(30 32 32)"/><circle cx="32" cy="32" r="21" stroke-dasharray="123.4 8.5" transform="rotate(130 32 32)"/><circle cx="32" cy="32" r="15" stroke-dasharray="86.2 8" transform="rotate(280 32 32)"/><circle cx="32" cy="32" r="9" stroke-dasharray="49.5 7" transform="rotate(190 32 32)"/><path d="M32 23v-6M47 32h6M32 53v6M23 32h-6"/></g><circle cx="32" cy="32" r="3.2" fill="#f0b429"/></svg>PopReport<span class="state">Live on the web</span></div>
+            <h3>See how rare a coin or banknote really is</h3>
+            <p class="desc">Population reports show how many examples exist at each grade. PopReport brings the PCGS, NGC and PMG numbers together, so collectors can look up an item once instead of three times.</p>
+            <ul class="facts"><li>More than 700 coins and banknotes tracked</li><li>The highest graded example for each issue year</li><li>A link for every item, ready to share</li></ul>
+            <div class="actions"><a class="btn btn-gold" href="https://population-report.com/" target="_blank" rel="noopener">Open PopReport</a></div>
+          </div>
+          <div class="report">
+            <div class="query"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>1 Drachma, Crete, 1901</div>
+            <div class="top"><div><small>Top grade</small><b>MS64</b></div><div><small>Graded by NGC</small><b>136</b></div></div>
+            <ul class="chart" role="img" aria-label="Number of coins NGC has graded at each grade from 35 to 64. Most are at 58, with 22 coins. Two reach the top grade, 64."><li><span>7</span><i style="--v:7"></i><span>35</span></li><li><span>6</span><i style="--v:6"></i><span>40</span></li><li><span>10</span><i style="--v:10"></i><span>45</span></li><li><span>7</span><i style="--v:7"></i><span>50</span></li><li><span>11</span><i style="--v:11"></i><span>53</span></li><li><span>15</span><i style="--v:15"></i><span>55</span></li><li><span>22</span><i style="--v:22"></i><span>58</span></li><li><span>7</span><i style="--v:7"></i><span>61</span></li><li><span>9</span><i style="--v:9"></i><span>62</span></li><li><span>3</span><i style="--v:3"></i><span>63</span></li><li class=best><span>2</span><i style="--v:2"></i><span>64</span></li></ul>
+            <p class="cap">Coins at each grade, 35 and above. NGC data from PopReport, December 2026.</p>
+          </div>
+        </article>
+
+        <article id="mydrawntale" class="product tale">
+          <div>
+            <div class="pname"><img src="mydrawntale/img/icon.png" alt="" width="256" height="256">My Drawntale<span class="state">Coming soon</span></div>
+            <h3>Your child’s drawing becomes a fairy tale</h3>
+            <p class="desc">Take a photo of a drawing. In a few minutes it becomes a story illustrated in the same style and read aloud with music, ready for bedtime.</p>
+            <ul class="facts"><li>Your child is the hero of the story</li><li>Record it in your own voice</li><li>Stories in Greek and English</li><li>No ads and no subscription</li></ul>
+            <div class="actions"><a class="btn btn-violet" href="mydrawntale/">Discover My Drawntale</a></div>
+          </div>
+          <div class="art">
+            <figure class="paper"><img src="mydrawntale/img/drawing.webp" alt="A child’s drawing of two children, a star and a green dragon" width="600" height="473" loading="lazy"><figcaption>The drawing</figcaption></figure>
+            <div class="phone"><img src="mydrawntale/img/screen-4.webp" alt="The same characters on a beach at sunset, in a story playing in the My Drawntale app" width="520" height="1129" loading="lazy"></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="services" class="services block">
+      <div class="in split">
+        <div><h2>What we can build with you</h2><p class="intro">We focus on native technologies, cloud back-ends and privacy-friendly use of AI, with special care for families and children.</p></div>
+        <ul class="rows">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 18.5h3"/></svg><div><h3>Native mobile apps</h3><p>iOS and Android apps, from the first idea and design to the App Store and Google Play.</p></div></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18.5a4.5 4.5 0 0 1-.4-9A6 6 0 0 1 18 11a3.8 3.8 0 0 1-.5 7.5Z"/></svg><div><h3>Cloud back-ends</h3><p>Secure, scalable back-ends on Google Cloud and Firebase, with EU data residency.</p></div></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v4M8 6v12M12 9v6M16 4v16M20 10v4"/></svg><div><h3>AI-powered features</h3><p>Responsible use of modern AI for text, images and voice, with privacy by design.</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="night block">
+      <div class="in split">
+        <div>
+          <h2>Have an app in mind?</h2>
+          <p class="lead">Tell us what you want to build, or ask us about one of our products.</p>
+          <dl class="reach">
+            <div><dt>Email</dt><dd><a href="mailto:info@infinite-loop.gr">info@infinite-loop.gr</a></dd></div>
+            <div><dt>Phone</dt><dd><a href="tel:+306948045683">+30 694 804 5683</a></dd></div>
+            <div><dt>Address</dt><dd>Mylopotamos, Kythira, Greece</dd></div>
+          </dl>
         </div>
-        <div class="form-group">
-          <label for="email" id="label-email"><span style="color: #d32f2f;">*</span> Email Address</label><br>
-          <input type="email" id="email" name="email" required>
-        </div>
-        <div class="form-group">
-          <label for="question" id="label-question"><span style="color: #d32f2f;">*</span> Leave your message</label><br>
-          <textarea id="question" name="question" rows="4" required></textarea>
-        </div>
-        <input type="text" id="honey" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
-        <button type="submit" class="submit-btn" id="submit-btn">SUBMIT</button>
-      </form>
+        <form id="contact-form" method="POST" action="#">
+          <div><label for="name">Name</label><input type="text" id="name" name="name" autocomplete="name" required></div>
+          <div><label for="email">Email address</label><input type="email" id="email" name="email" autocomplete="email" required></div>
+          <div class="wide"><label for="question">Your message</label><textarea id="question" name="question" rows="5" required></textarea></div>
+          <input class="hp" type="text" id="honey" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <p class="wide hint">We use your details only to answer you. The form is sent through FormSubmit. See our <a href="privacy.html">privacy policy</a>.</p>
+          <button type="submit" class="btn btn-ink wide" id="submit-btn">Send message</button>
+          <p id="form-status" class="wide" role="status"></p>
+        </form>
+      </div>
     </section>
   </main>
+
   <footer>
-    <div class="founders">
-      <div class="founder">
-        <h4>Pantelis Giazitsis</h4>
-        <a href="https://www.linkedin.com/in/pantelis-giazitsis-a0a30357/" target="_blank" rel="noopener noreferrer"
-          title="LinkedIn"><i class="fab fa-linkedin"></i></a>
-        <a href="https://github.com/pantelisss" target="_blank" rel="noopener noreferrer" title="GitHub"><i
-            class="fab fa-github"></i></a>
+    <div class="in">
+      <div class="foot">
+        <img src="logo-on-dark.svg" alt="Infinite Loop" width="557" height="82">
+        <ul class="founders">
+          <li>Pantelis Giazitsis <a href="https://www.linkedin.com/in/pantelis-giazitsis-a0a30357/" target="_blank" rel="noopener noreferrer" aria-label="Pantelis Giazitsis on LinkedIn">LinkedIn</a> <a href="https://github.com/pantelisss" target="_blank" rel="noopener noreferrer" aria-label="Pantelis Giazitsis on GitHub">GitHub</a></li>
+          <li>Manolis Zervos <a href="https://www.linkedin.com/in/manolis-zervos-5a2146108/" target="_blank" rel="noopener noreferrer" aria-label="Manolis Zervos on LinkedIn">LinkedIn</a> <a href="https://github.com/manoszer" target="_blank" rel="noopener noreferrer" aria-label="Manolis Zervos on GitHub">GitHub</a></li>
+        </ul>
       </div>
-      <div class="founder">
-        <h4>Manolis Zervos</h4>
-        <a href="https://www.linkedin.com/in/manolis-zervos-5a2146108/" target="_blank" rel="noopener noreferrer"
-          title="LinkedIn"><i class="fab fa-linkedin"></i></a>
-        <a href="https://github.com/manoszer" target="_blank" rel="noopener noreferrer" title="GitHub"><i
-            class="fab fa-github"></i></a>
+      <div class="legal">
+        <span>&copy; <span id="year">2026</span> INFINITE LOOP O.E.</span>
+        <span>G.E.MI. No. 169636209000 &middot; Tax ID 802085418</span>
+        <a href="privacy.html">Privacy policy</a>
       </div>
-    </div>
-    <div class="company">
-      <p class="company-name">INFINITE LOOP O.E.</p>
-      <p><a href="mailto:info@infinite-loop.gr">info@infinite-loop.gr</a></p>
-      <p class="address">Mylopotamos, Kythira, Greece</p>
-      <p><span id="label-gemi">G.E.MI. No.</span>: 169636209000 &middot; <span id="label-tax-id">Tax ID</span>: 802085418</p>
-    </div>
-    <div class="copyright">
-      &copy; <span id="year">2026</span> INFINITE LOOP O.E. <span id="rights">All rights reserved.</span>
-      &middot; <a href="privacy.html">Privacy Policy</a>
     </div>
   </footer>
-  <script>
-    // Η φόρμα στέλνει το μήνυμα στο info@infinite-loop.gr μέσω της υπηρεσίας FormSubmit (χωρίς δικό μας server).
-    // Την πρώτη φορά η FormSubmit στέλνει email επιβεβαίωσης στο info@: πατάμε «Activate» μία φορά.
-    let localizedTexts = {
-      success_message: "Many thanks for contacting us! We will get back to you as soon as possible.",
-      error_message: "Failed to send message. Please try again or email us at info@infinite-loop.gr."
-    };
-    fetch('locales/en.json').then(r => r.json()).then(t => { localizedTexts = t; }).catch(() => {});
-    document.getElementById('year').textContent = new Date().getFullYear();
 
-    const form = document.getElementById('contact-form');
-    form.addEventListener('submit', async function (event) {
-      event.preventDefault();
-      const btn = document.getElementById('submit-btn');
-      btn.disabled = true;
-      try {
-        const res = await fetch('https://formsubmit.co/ajax/info@infinite-loop.gr', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-          body: JSON.stringify({
-            name: document.getElementById('name').value,
-            email: document.getElementById('email').value,
-            message: document.getElementById('question').value,
-            _subject: 'New message from infinite-loop.gr',
-            _template: 'table',
-            _honey: document.getElementById('honey').value
-          })
-        });
-        const data = await res.json().catch(() => ({}));
-        const msg = String(data.message || '');
-        // Πριν την πρώτη ενεργοποίηση η FormSubmit απαντά «needs Activation» και στέλνει email στο info@: δεν είναι σφάλμα του επισκέπτη
-        const needsActivation = /activat/i.test(msg);
-        if (!needsActivation && (!res.ok || data.success === 'false' || data.success === false)) throw new Error(msg || res.status);
-        alert(localizedTexts.success_message);
-        form.reset();
-      } catch (e) {
-        console.error('Contact form error:', e);
-        alert(localizedTexts.error_message);
-      } finally {
-        btn.disabled = false;
-      }
-    });
-  </script>
+  <script src="js/home.js"></script>
 </body>
 
 </html>
